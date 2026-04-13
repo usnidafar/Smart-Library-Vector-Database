@@ -1,0 +1,42 @@
+[
+    {
+        "id": "B001",
+        "judul": "Clean Code",
+        "penulis": "Robert C. Martin",
+        "tahun": 2008,
+        "kategori": "Teknologi",
+        "stok": 5
+    },
+    {
+        "id": "B002",
+        "judul": "Laskar Pelangi",
+        "penulis": "Andrea Hirata",
+        "tahun": 2005,
+        "kategori": "Fiksi",
+        "stok": 8
+    },
+    {
+        "id": "B003",
+        "judul": "Introduction to Algorithms",
+        "penulis": "Thomas H. Cormen",
+        "tahun": 2009,
+        "kategori": "Teknologi",
+        "stok": 3
+    },
+    {
+        "id": "B004",
+        "judul": "Sapiens",
+        "penulis": "Yuval Noah Harari",
+        "tahun": 2011,
+        "kategori": "Sejarah",
+        "stok": 4
+    },
+    {
+        "id": "B005",
+        "judul": "Filosofi Teras",
+        "penulis": "Henry Manampiring",
+        "tahun": 2018,
+        "kategori": "Pengembangan Diri",
+        "stok": 10
+    }
+]

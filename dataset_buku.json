@@ -1,0 +1,58 @@
+[
+  {
+    "judul": "Python Crash Course",
+    "penulis": "Eric Matthes",
+    "kategori": "Teknologi",
+    "tahun": 2023,
+    "deskripsi": "Buku panduan lengkap belajar bahasa pemrograman Python untuk pemula hingga mahir. Membahas dasar koding, logika pemrograman, dan pembuatan aplikasi sederhana."
+  },
+  {
+    "judul": "Clean Code: A Handbook of Agile Software Craftsmanship",
+    "penulis": "Robert C. Martin",
+    "kategori": "Teknologi",
+    "tahun": 2008,
+    "deskripsi": "Panduan standar industri untuk menulis kode program yang rapi, mudah dibaca, dan bebas bug. Wajib dibaca oleh software engineer."
+  },
+  {
+    "judul": "Algoritma dan Struktur Data Dasar",
+    "penulis": "Rinaldi Munir",
+    "kategori": "Teknologi",
+    "tahun": 2015,
+    "deskripsi": "Materi fundamental ilmu komputer tentang algoritma, flowchart, dan cara berpikir komputasional untuk memecahkan masalah koding."
+  },
+  {
+    "judul": "Belajar Pemrograman Web: HTML, CSS, PHP",
+    "penulis": "Eko Kurniawan",
+    "kategori": "Teknologi",
+    "tahun": 2021,
+    "deskripsi": "Tutorial lengkap membuat website dari nol menggunakan koding HTML, CSS dan PHP untuk pemula."
+  },
+  {
+    "judul": "Sapiens: Riwayat Singkat Umat Manusia",
+    "penulis": "Yuval Noah Harari",
+    "kategori": "Sejarah",
+    "tahun": 2011,
+    "deskripsi": "Membahas sejarah evolusi manusia dari zaman batu hingga revolusi kognitif modern."
+  },
+  {
+    "judul": "Resep Masakan Nusantara Warisan Leluhur",
+    "penulis": "Siska Soewitomo",
+    "kategori": "Kuliner",
+    "tahun": 2020,
+    "deskripsi": "Kumpulan resep masakan tradisional Indonesia yang lezat dan mudah dibuat di rumah."
+  },
+  {
+    "judul": "Machine Learning Yearning",
+    "penulis": "Andrew Ng",
+    "kategori": "Teknologi & AI",
+    "tahun": 2018,
+    "deskripsi": "Strategi teknis untuk menyusun proyek kecerdasan buatan (AI) dan machine learning."
+  },
+  {
+    "judul": "Sejarah Perang Dunia II Lengkap",
+    "penulis": "P.K. Ojong",
+    "kategori": "Sejarah",
+    "tahun": 2005,
+    "deskripsi": "Kronologi lengkap peristiwa perang dunia kedua, strategi militer, dan dampaknya bagi dunia."
+  }
+]
